@@ -1,0 +1,209 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro">
+
+
+    <xacro:property name="right_arm_base_radius" value="0.040"/>
+    <xacro:property name="right_arm_base_length" value="0.1"/>
+
+    <xacro:property name="right_upper_arm_radius" value="0.04"/>
+    <xacro:property name="right_upper_arm_length" value="0.27"/>
+
+    <xacro:property name="right_forearm_radius" value="0.035"/>
+    <xacro:property name="right_forearm_length" value="0.25"/>
+
+    <xacro:property name="right_upper_arm_forearm_base_radius" value="0.04"/>
+    <xacro:property name="right_upper_arm_forearm_base_length" value="0.05"/>
+
+    <xacro:property name="right_palm_length" value="0.020"/>
+    <xacro:property name="right_palm_width" value="0.06"/>
+    <xacro:property name="right_palm_height" value="0.06"/>
+
+    <xacro:property name="right_finger_radius" value="0.005"/>
+    <xacro:property name="right_finger_length" value="0.04"/>
+
+
+    <xacro:property name="right_thumb_radius" value="0.005"/>
+    <xacro:property name="right_thumb_length" value="0.03"/>
+
+    <link name="arm_base_link">
+        <visual>
+            <geometry>
+                <cylinder radius="${right_arm_base_radius}" length="${right_arm_base_length}" />
+            </geometry>
+            <origin xyz="${right_arm_base_length / 2} 0 0" rpy="0 -${pi/2} 0"/>
+            <material name="grey"/> 
+        </visual>
+    </link>
+
+    <link name="upper_arm_link">
+        <visual>
+            <geometry>
+                <cylinder radius="${right_upper_arm_radius}" length="${right_upper_arm_length}" />
+            </geometry>
+            <origin xyz="0 0 -${right_upper_arm_length / 2}" rpy="0 0 0"/>
+            <material name="grey"/> 
+        </visual>
+    </link>
+
+    <link name="upper_arm_forearm_base_link">
+        <visual>
+            <geometry>
+                <cylinder radius="${right_upper_arm_forearm_base_radius}" length="${right_upper_arm_forearm_base_length}" />
+            </geometry>
+            <origin xyz="0 0 0" rpy="0 0 0"/>
+            <material name="grey"/> 
+        </visual>
+    </link>
+
+    <link name="forearm_link">
+        <visual>
+            <geometry>
+                <cylinder radius="${right_forearm_radius}" length="${right_forearm_length}" />
+            </geometry>
+            <origin xyz="0 0 -${right_forearm_length / 2}" rpy="0 0 0"/>
+            <material name="grey"/> 
+        </visual>
+    </link>
+
+    <link name="palm_link">
+        <visual>
+            <geometry>
+                <box size="${right_palm_length} ${right_palm_width} ${right_palm_height}" />
+            </geometry>
+            <origin xyz="0 0 0" rpy="0 0 0"/>
+            <material name="grey"/> 
+        </visual>
+    </link>
+
+    <link name="finger_link_1">
+        <visual>
+            <geometry>
+                <cylinder radius="${right_finger_radius}" length="${right_finger_length}" />
+            </geometry>
+            <origin xyz="0 0 -${right_finger_length / 2}" rpy="0 0 0"/>
+            <material name="grey"/> 
+        </visual>
+    </link>
+
+    <link name="finger_link_2">
+        <visual>
+            <geometry>
+                <cylinder radius="${right_finger_radius}" length="${right_finger_length}" />
+            </geometry>
+            <origin xyz="0 0 -${right_finger_length / 2}" rpy="0 0 0"/>
+            <material name="grey"/> 
+        </visual>
+    </link>
+
+    <link name="finger_link_3">
+        <visual>
+            <geometry>
+                <cylinder radius="${right_finger_radius}" length="${right_finger_length}" />
+            </geometry>
+            <origin xyz="0 0 -${right_finger_length / 2}" rpy="0 0 0"/>
+            <material name="grey"/> 
+        </visual>
+    </link>
+
+    <link name="finger_link_4">
+        <visual>
+            <geometry>
+                <cylinder radius="${right_finger_radius}" length="${right_finger_length}" />
+            </geometry>
+            <origin xyz="0 0 -${right_finger_length / 2}" rpy="0 0 0"/>
+            <material name="grey"/> 
+        </visual>
+    </link>
+
+    <link name="thumb_link">
+        <visual>
+            <geometry>
+                <cylinder radius="${right_thumb_radius}" length="${right_thumb_length}" />
+            </geometry>
+            <origin xyz="0 ${right_thumb_length / 2} 0" rpy="${pi/2} 0 0"/>
+            <material name="grey"/> 
+        </visual>
+    </link>
+
+
+
+    <joint name="right_arm_base_joint" type="continuous">
+        <parent link="torso_link"/>
+        <child link="arm_base_link"/>
+        <origin xyz="${torso_length/2} 0 ${7*torso_height/8}" rpy="0 0 0"/>
+        <axis xyz="1 0 0"/>
+
+    </joint>
+
+    <joint name="right_upper_arm_joint" type="revolute">
+        <parent link="arm_base_link"/>
+        <child link="upper_arm_link"/>
+        <origin xyz="${right_arm_base_length} 0 0" rpy="0 0 0"/>
+        <axis xyz="0 1 0"/>
+        <limit effort="100" velocity="1" lower="-${pi}" upper="0"/>
+    </joint>
+
+    <joint name="right_upper_arm_forearm_base_joint" type="continuous">
+        <parent link="upper_arm_link"/>
+        <child link="upper_arm_forearm_base_link"/>
+        <origin xyz="0 0 -${right_upper_arm_length}" rpy="0 0 0"/>
+        <axis xyz="0 0 1"/>
+    </joint>
+
+    <joint name="right_forearm_joint" type="revolute">
+        <parent link="upper_arm_forearm_base_link"/>
+        <child link="forearm_link"/>
+        <origin xyz="0 0 0" rpy="0 0 0"/>
+        <axis xyz="1 0 0"/>
+        <limit effort="100" velocity="1" lower="-${pi/2}" upper="${pi/2}"/>
+    </joint>
+
+    <joint name="right_palm_joint" type="revolute">
+        <parent link="forearm_link"/>
+        <child link="palm_link"/>
+        <origin xyz="0 0 -${right_forearm_length}" rpy="0 0 0"/>
+        <axis xyz="0 1 0"/>
+        <limit effort="100" velocity="1" lower="-${pi/2}" upper="${pi/2}"/>
+    </joint>
+
+    <joint name="right_finger_joint_1" type="revolute">
+        <parent link="palm_link"/>
+        <child link="finger_link_1"/>
+        <origin xyz="0 ${9 * right_palm_length / 8} -${right_palm_height / 2}" rpy="0 0 0"/>
+        <axis xyz="0 1 0"/>
+        <limit effort="100" velocity="1" lower="-${pi/2}" upper="${pi/2}"/>
+    </joint>
+
+    <joint name="right_finger_joint_2" type="revolute">
+        <parent link="palm_link"/>
+        <child link="finger_link_2"/>
+        <origin xyz="0 ${3 * right_palm_length / 8} -${right_palm_height / 2}" rpy="0 0 0"/>
+        <axis xyz="0 1 0"/>
+        <limit effort="100" velocity="1" lower="-${pi/2}" upper="${pi/2}"/>
+    </joint>
+
+    <joint name="right_finger_joint_3" type="revolute">
+        <parent link="palm_link"/>
+        <child link="finger_link_3"/>
+        <origin xyz="0 -${3 * right_palm_length / 8} -${right_palm_height / 2}" rpy="0 0 0"/>
+        <axis xyz="0 1 0"/>
+        <limit effort="100" velocity="1" lower="-${pi/2}" upper="${pi/2}"/>
+    </joint>
+
+    <joint name="right_finger_joint_4" type="revolute">
+        <parent link="palm_link"/>
+        <child link="finger_link_4"/>
+        <origin xyz="0 -${9 * right_palm_length / 8} -${right_palm_height / 2}" rpy="0 0 0"/>
+        <axis xyz="0 1 0"/>
+        <limit effort="100" velocity="1" lower="-${pi/2}" upper="${pi/2}"/>
+    </joint>
+
+    <joint name="right_thumb_joint" type="revolute">
+        <parent link="palm_link"/>
+        <child link="thumb_link"/>
+        <origin xyz="0 ${right_palm_width / 2} -${right_palm_height / 3}" rpy="0 0 0"/>
+        <axis xyz="0 0 1"/>
+        <limit effort="100" velocity="1" lower="-${pi/2}" upper="${pi/2}"/>
+    </joint>
+
+</robot>

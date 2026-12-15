@@ -1,0 +1,1 @@
+/home/galdrux/gazebo_projets/humanoid_ws/build/humanoid_description/ament_cmake_environment_hooks/local_setup.bash

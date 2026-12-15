@@ -1,0 +1,92 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro">
+
+
+    <xacro:property name="right_thigh_radius" value="0.045"/>
+    <xacro:property name="right_thigh_length" value="0.32"/>
+
+    <xacro:property name="right_shin_radius" value="0.035"/>
+    <xacro:property name="right_shin_length" value="0.32"/>
+
+    <xacro:property name="right_foot_length" value="0.11"/>
+    <xacro:property name="right_foot_width" value="0.15"/>
+    <xacro:property name="right_foot_height" value="0.05"/>
+
+    <xacro:property name="right_toe_length" value="0.11"/>
+    <xacro:property name="right_toe_width" value="0.07"/>
+    <xacro:property name="right_toe_height" value="0.03"/>
+
+
+    <link name="right_thigh_link">
+        <visual>
+            <geometry>
+                <cylinder radius="${right_thigh_radius}" length="${right_thigh_length}" />
+            </geometry>
+            <origin xyz="0 0 -${right_thigh_length / 2}" rpy="0 0 0"/>
+            <material name="grey"/> 
+        </visual>
+    </link>   
+
+    <link name="right_shin_link">
+        <visual>
+            <geometry>
+                <cylinder radius="${right_shin_radius}" length="${right_shin_length}" />
+            </geometry>
+            <origin xyz="0 0 -${right_shin_length / 2}" rpy="0 0 0"/>
+            <material name="grey"/> 
+        </visual>
+    </link>
+
+    <link name="right_foot_link">
+        <visual>
+            <geometry>
+                <box size="${right_foot_length} ${right_foot_width} ${right_foot_height}" />
+            </geometry>
+            <origin xyz="0 ${right_foot_width / 4} 0" rpy="0 0 0"/>
+            <material name="grey"/> 
+        </visual>
+    </link>
+
+    <link name="right_toe_link">
+        <visual>
+            <geometry>
+                <box size="${right_toe_length} ${right_toe_width} ${right_toe_height}" />
+            </geometry>
+            <origin xyz="0 ${right_toe_width / 2} 0" rpy="0 0 0"/>
+            <material name="grey"/> 
+        </visual>
+    </link>
+
+
+    <joint name="right_hip_joint" type="revolute">
+        <parent link="pelvis_link"/>
+        <child link="right_thigh_link"/>
+        <origin xyz="${base_length / 2} 0 0" rpy="0 0 0"/>
+        <axis xyz="1 0 0"/>
+        <limit effort="100" velocity="1" lower="-${pi/2}" upper="${pi/2}"/>
+    </joint>
+
+    <joint name="right_knee_joint" type="revolute">
+        <parent link="right_thigh_link"/>
+        <child link="right_shin_link"/>
+        <origin xyz="0 0 -${right_thigh_length}" rpy="0 0 0"/>
+        <axis xyz="1 0 0"/>
+        <limit effort="100" velocity="1" lower="-${pi/2}" upper="0"/>
+    </joint>
+
+    <joint name="right_ankle_joint" type="revolute">
+        <parent link="right_shin_link"/>
+        <child link="right_foot_link"/>
+        <origin xyz="0 0 -${right_shin_length}" rpy="0 0 0"/>
+        <axis xyz="1 0 0"/> 
+        <limit effort="100" velocity="1" lower="-${pi/2}" upper="${pi/4}"/>
+    </joint>
+
+    <joint name="right_toe_joint" type="revolute">
+        <parent link="right_foot_link"/>
+        <child link="right_toe_link"/>
+        <origin xyz="0 ${3* right_foot_width / 4} -${right_toe_height / 4}" rpy="0 0 0"/>
+        <axis xyz="1 0 0"/>
+        <limit effort="100" velocity="1" lower="-${pi/2}" upper="${pi/2}"/>
+    </joint>    
+</robot>
