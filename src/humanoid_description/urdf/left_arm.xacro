@@ -33,6 +33,15 @@
             <origin xyz="-${left_arm_base_length / 2} 0 0" rpy="0 ${pi/2} 0"/>
             <material name="grey"/> 
         </visual>
+        <collision>
+            <geometry>
+                <cylinder radius="${left_arm_base_radius}" length="${left_arm_base_length}" />
+            </geometry>
+            <origin xyz="-${left_arm_base_length / 2} 0 0" rpy="0 ${pi/2} 0"/>
+        </collision>
+
+        <xacro:cylinder_inertia m="0.25" r="${left_arm_base_radius}" l="${left_arm_base_length}" o_xyz="-${left_arm_base_length / 2} 0 0" o_rpy="0 ${pi/2} 0" />
+
     </link>
 
     <link name="left_upper_arm_link">
@@ -43,6 +52,15 @@
             <origin xyz="0 0 -${left_upper_arm_length / 2}" rpy="0 0 0"/>
             <material name="grey"/> 
         </visual>
+        <collision>
+            <geometry>
+                <cylinder radius="${left_upper_arm_radius}" length="${left_upper_arm_length}" />
+            </geometry>
+            <origin xyz="0 0 -${left_upper_arm_length / 2}" rpy="0 0 0"/>
+        </collision>
+
+        <xacro:cylinder_inertia m="0.75" r="${left_upper_arm_radius}" l="${left_upper_arm_length}" o_xyz="0 0 -${left_upper_arm_length / 2}" o_rpy="0 0 0" />
+
     </link>
 
     <link name="left_upper_arm_forearm_base_link">
@@ -53,6 +71,15 @@
             <origin xyz="0 0 0" rpy="0 0 0"/>
             <material name="grey"/> 
         </visual>
+        <collision>
+            <geometry>
+                <cylinder radius="${left_upper_arm_forearm_base_radius}" length="${left_upper_arm_forearm_base_length}" />
+            </geometry>
+            <origin xyz="0 0 0" rpy="0 0 0"/>
+        </collision>
+
+        <xacro:cylinder_inertia m="0.15" r="${left_upper_arm_forearm_base_radius}" l="${left_upper_arm_forearm_base_length}" o_xyz="0 0 0" o_rpy="0 0 0" />
+
     </link>
 
     <link name="left_forearm_link">
@@ -63,6 +90,15 @@
             <origin xyz="0 0 -${left_forearm_length / 2}" rpy="0 0 0"/>
             <material name="grey"/> 
         </visual>
+        <collision>
+            <geometry>
+                <cylinder radius="${left_forearm_radius}" length="${left_forearm_length}" />
+            </geometry>
+            <origin xyz="0 0 -${left_forearm_length / 2}" rpy="0 0 0"/>
+        </collision>
+
+        <xacro:cylinder_inertia m="0.55" r="${left_forearm_radius}" l="${left_forearm_length}" o_xyz="0 0 -${left_forearm_length / 2}" o_rpy="0 0 0" />
+
     </link>
 
     <link name="left_palm_link">
@@ -73,6 +109,15 @@
             <origin xyz="0 0 0" rpy="0 0 0"/>
             <material name="grey"/> 
         </visual>
+        <collision>
+            <geometry>
+                <box size="${left_palm_length} ${left_palm_width} ${left_palm_height}" />
+            </geometry>
+            <origin xyz="0 0 0" rpy="0 0 0"/>
+        </collision>
+
+        <xacro:box_inertia m="0.18" x="${left_palm_length}" y="${left_palm_width}" z="${left_palm_height}" o_xyz="0 0 0" o_rpy="0 0 0" />
+
     </link>
 
     <link name="left_finger_link_1">
@@ -83,6 +128,15 @@
             <origin xyz="0 0 -${left_finger_length / 2}" rpy="0 0 0"/>
             <material name="grey"/> 
         </visual>
+        <collision>
+            <geometry>
+                <cylinder radius="${left_finger_radius}" length="${left_finger_length}" />
+            </geometry>
+            <origin xyz="0 0 -${left_finger_length / 2}" rpy="0 0 0"/>
+        </collision>
+
+        <xacro:cylinder_inertia m="0.02" r="${left_finger_radius}" l="${left_finger_length}" o_xyz="0 0 -${left_finger_length / 2}" o_rpy="0 0 0" />
+
     </link>
 
     <link name="left_finger_link_2">
@@ -93,6 +147,15 @@
             <origin xyz="0 0 -${left_finger_length / 2}" rpy="0 0 0"/>
             <material name="grey"/> 
         </visual>
+        <collision>
+            <geometry>
+                <cylinder radius="${left_finger_radius}" length="${left_finger_length}" />
+            </geometry>
+            <origin xyz="0 0 -${left_finger_length / 2}" rpy="0 0 0"/>
+        </collision>
+
+        <xacro:cylinder_inertia m="0.02" r="${left_finger_radius}" l="${left_finger_length}" o_xyz="0 0 -${left_finger_length / 2}" o_rpy="0 0 0" />
+
     </link>
 
     <link name="left_finger_link_3">
@@ -103,6 +166,15 @@
             <origin xyz="0 0 -${left_finger_length / 2}" rpy="0 0 0"/>
             <material name="grey"/> 
         </visual>
+        <collision>
+            <geometry>
+                <cylinder radius="${left_finger_radius}" length="${left_finger_length}" />
+            </geometry>
+            <origin xyz="0 0 -${left_finger_length / 2}" rpy="0 0 0"/>
+        </collision>
+
+        <xacro:cylinder_inertia m="0.02" r="${left_finger_radius}" l="${left_finger_length}" o_xyz="0 0 -${left_finger_length / 2}" o_rpy="0 0 0" />
+
     </link>
 
     <link name="left_finger_link_4">
@@ -113,6 +185,15 @@
             <origin xyz="0 0 -${left_finger_length / 2}" rpy="0 0 0"/>
             <material name="grey"/> 
         </visual>
+        <collision>
+            <geometry>
+                <cylinder radius="${left_finger_radius}" length="${left_finger_length}" />
+            </geometry>
+            <origin xyz="0 0 -${left_finger_length / 2}" rpy="0 0 0"/>
+        </collision>
+
+        <xacro:cylinder_inertia m="0.02" r="${left_finger_radius}" l="${left_finger_length}" o_xyz="0 0 -${left_finger_length / 2}" o_rpy="0 0 0" />
+
     </link>
 
     <link name="left_thumb_link">
@@ -123,6 +204,15 @@
             <origin xyz="0 -${left_thumb_length / 2} 0" rpy="-${pi/2} 0 0"/>
             <material name="grey"/> 
         </visual>
+        <collision>
+            <geometry>
+                <cylinder radius="${left_thumb_radius}" length="${left_thumb_length}" />
+            </geometry>
+            <origin xyz="0 -${left_thumb_length / 2} 0" rpy="-${pi/2} 0 0"/>
+        </collision>
+
+        <xacro:cylinder_inertia m="0.02" r="${left_thumb_radius}" l="${left_thumb_length}" o_xyz="0 -${left_thumb_length / 2} 0" o_rpy="-${pi/2} 0 0" />
+
     </link>
 
 

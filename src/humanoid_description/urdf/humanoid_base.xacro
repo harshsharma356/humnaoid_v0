@@ -35,6 +35,15 @@
             <origin xyz="0 0 0" rpy="0 0 0"/>
             <material name="grey"/>
         </visual>
+        <collision>
+            <geometry>
+                <box size="${base_length} ${base_width} ${base_height}" />
+            </geometry>
+            <origin xyz="0 0 0" rpy="0 0 0"/>
+        </collision>
+
+        <xacro:box_inertia m="4.0" x="${base_length}" y="${base_width}" z="${base_height}" o_xyz="0 0 0" o_rpy="0 0 0" />
+
 
     </link>
 
@@ -48,6 +57,15 @@
             <origin xyz="0 0 ${torso_height/2}" rpy="0 0 0"/>
             <material name="grey"/>
         </visual>
+        <collision>
+            <geometry>
+                <box size="${torso_length} ${torso_width} ${torso_height}" />
+            </geometry>
+            <origin xyz="0 0 ${torso_height/2}" rpy="0 0 0"/>
+        </collision>
+
+        <xacro:box_inertia m="5.0" x="${torso_length}" y="${torso_width}" z="${torso_height}" o_xyz="0 0 ${torso_height/2}" o_rpy="0 0 0" />
+
     </link>
 
     <link name="neck_link">
@@ -58,6 +76,15 @@
             <origin xyz="0 0 ${neck_length/2}" rpy="0 0 0"/>
             <material name="grey"/>
         </visual>
+        <collision>
+            <geometry>
+                <cylinder radius="${neck_radius}" length="${neck_length}" />
+            </geometry>
+            <origin xyz="0 0 ${neck_length/2}" rpy="0 0 0"/>
+        </collision>
+
+        <xacro:cylinder_inertia m="0.25" r="${neck_radius}" l="${neck_length}" o_xyz="0 0 ${neck_length/2}" o_rpy="0 0 0" />
+
     </link>
 
     <link name="head_link">
@@ -68,6 +95,15 @@
             <origin xyz="0 0 ${head_height/2}" rpy="0 0 0"/>
             <material name="grey"/>
         </visual>
+        <collision>
+            <geometry>
+                <box size="${head_lenth} ${head_width} ${head_height}" />
+            </geometry>
+            <origin xyz="0 0 ${head_height/2}" rpy="0 0 0"/>
+        </collision>
+
+        <xacro:box_inertia m="1.0" x="${head_lenth}" y="${head_width}" z="${head_height}" o_xyz="0 0 ${head_height/2}" o_rpy="0 0 0" />
+
     </link>
 
 

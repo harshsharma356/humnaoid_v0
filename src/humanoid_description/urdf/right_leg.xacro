@@ -25,6 +25,15 @@
             <origin xyz="0 0 -${right_thigh_length / 2}" rpy="0 0 0"/>
             <material name="grey"/> 
         </visual>
+        <collision>
+            <geometry>
+                <cylinder radius="${right_thigh_radius}" length="${right_thigh_length}" />
+            </geometry>
+            <origin xyz="0 0 -${right_thigh_length / 2}" rpy="0 0 0"/>
+        </collision>
+
+        <xacro:cylinder_inertia m="2.0" r="${right_thigh_radius}" l="${right_thigh_length}" o_xyz="0 0 -${right_thigh_length / 2}" o_rpy="0 0 0" />
+
     </link>   
 
     <link name="right_shin_link">
@@ -35,6 +44,15 @@
             <origin xyz="0 0 -${right_shin_length / 2}" rpy="0 0 0"/>
             <material name="grey"/> 
         </visual>
+        <collision>
+            <geometry>
+                <cylinder radius="${right_shin_radius}" length="${right_shin_length}" />
+            </geometry>
+            <origin xyz="0 0 -${right_shin_length / 2}" rpy="0 0 0"/>
+        </collision>
+
+        <xacro:cylinder_inertia m="1.4" r="${right_shin_radius}" l="${right_shin_length}" o_xyz="0 0 -${right_shin_length / 2}" o_rpy="0 0 0" />
+
     </link>
 
     <link name="right_foot_link">
@@ -45,6 +63,15 @@
             <origin xyz="0 ${right_foot_width / 4} 0" rpy="0 0 0"/>
             <material name="grey"/> 
         </visual>
+        <collision>
+            <geometry>
+                <box size="${right_foot_length} ${right_foot_width} ${right_foot_height}" />
+            </geometry>
+            <origin xyz="0 ${right_foot_width / 4} 0" rpy="0 0 0"/>
+        </collision>
+
+        <xacro:box_inertia m="0.55" x="${right_foot_length}" y="${right_foot_width}" z="${right_foot_height}" o_xyz="0 ${right_foot_width / 4} 0" o_rpy="0 0 0" />
+
     </link>
 
     <link name="right_toe_link">
@@ -55,6 +82,15 @@
             <origin xyz="0 ${right_toe_width / 2} 0" rpy="0 0 0"/>
             <material name="grey"/> 
         </visual>
+        <collision>
+            <geometry>
+                <box size="${right_toe_length} ${right_toe_width} ${right_toe_height}" />
+            </geometry>
+            <origin xyz="0 ${right_toe_width / 2} 0" rpy="0 0 0"/>
+        </collision>
+
+        <xacro:box_inertia m="0.12" x="${right_toe_length}" y="${right_toe_width}" z="${right_toe_height}" o_xyz="0 ${right_toe_width / 2} 0" o_rpy="0 0 0" />
+
     </link>
 
 
