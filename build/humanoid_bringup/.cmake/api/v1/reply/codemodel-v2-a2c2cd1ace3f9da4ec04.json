@@ -7,7 +7,7 @@
 				{
 					"build" : ".",
 					"hasInstallRule" : true,
-					"jsonFile" : "directory-.-93081da17216484544f1.json",
+					"jsonFile" : "directory-.-672bb64eb797121d381f.json",
 					"minimumCMakeVersion" : 
 					{
 						"string" : "3.20"

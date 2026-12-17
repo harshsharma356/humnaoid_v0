@@ -1,2 +1,1 @@
-source;share/humanoid_bringup/environment/ament_prefix_path.sh
-source;share/humanoid_bringup/environment/path.sh
+/home/galdrux/gazebo_projets/humanoid_ws/build/humanoid_bringup/ament_cmake_environment_hooks/local_setup.dsv

@@ -31,7 +31,7 @@
             <origin xyz="0 0 -${left_thigh_length / 2}" rpy="0 0 0"/>
         </collision>
 
-        <xacro:cylinder_inertia m="2.0" r="${left_thigh_radius}" l="${left_thigh_length}" o_xyz="0 0 -${left_thigh_length / 2}" o_rpy="0 0 0" />
+        <xacro:cylinder_inertia m="3.13199105" r="${left_thigh_radius}" l="${left_thigh_length}" o_xyz="0 0 -${left_thigh_length / 2}" o_rpy="0 0 0" />
 
     </link>   
 
@@ -51,7 +51,7 @@
             <origin xyz="0 0 -${left_shin_length / 2}" rpy="0 0 0"/>
         </collision>
 
-        <xacro:cylinder_inertia m="1.4" r="${left_shin_radius}" l="${left_shin_length}" o_xyz="0 0 -${left_shin_length / 2}" o_rpy="0 0 0" />
+        <xacro:cylinder_inertia m="2.19239374" r="${left_shin_radius}" l="${left_shin_length}" o_xyz="0 0 -${left_shin_length / 2}" o_rpy="0 0 0" />
 
     </link>
 
@@ -70,7 +70,7 @@
             <origin xyz="0 ${left_foot_width / 4} 0" rpy="0 0 0"/>
         </collision>
 
-        <xacro:box_inertia m="0.55" x="${left_foot_length}" y="${left_foot_width}" z="${left_foot_height}" o_xyz="0 ${left_foot_width / 4} 0" o_rpy="0 0 0" />
+        <xacro:box_inertia m="0.86129754" x="${left_foot_length}" y="${left_foot_width}" z="${left_foot_height}" o_xyz="0 ${left_foot_width / 4} 0" o_rpy="0 0 0" />
 
     </link>
 
@@ -89,7 +89,7 @@
             <origin xyz="0 ${left_toe_width / 2} 0" rpy="0 0 0"/>
         </collision>
 
-        <xacro:box_inertia m="0.12" x="${left_toe_length}" y="${left_toe_width}" z="${left_toe_height}" o_xyz="0 ${left_toe_width / 2} 0" o_rpy="0 0 0" />
+        <xacro:box_inertia m="0.18791946" x="${left_toe_length}" y="${left_toe_width}" z="${left_toe_height}" o_xyz="0 ${left_toe_width / 2} 0" o_rpy="0 0 0" />
 
     </link>
 

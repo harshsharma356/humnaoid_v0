@@ -1,0 +1,25 @@
+-- Found ament_cmake: 2.5.7 (/opt/ros/jazzy/share/ament_cmake/cmake)
+-- Override CMake install command with custom implementation using symlinks instead of copying resources
+-- Configuring done (0.3s)
+-- Generating done (0.0s)
+-- Build files have been written to: /home/galdrux/gazebo_projets/humanoid_ws/build/humanoid_bringup
+-- Install configuration: ""
+-- Execute custom install script
+-- Symlinking: /home/galdrux/gazebo_projets/humanoid_ws/install/humanoid_bringup/share/humanoid_bringup/config/gazebo_bridge.yaml
+-- Symlinking: /home/galdrux/gazebo_projets/humanoid_ws/install/humanoid_bringup/share/humanoid_bringup/launch/humanoid_gazebo.launch.xml
+-- Symlinking: /home/galdrux/gazebo_projets/humanoid_ws/install/humanoid_bringup/share/humanoid_bringup/world/test_world.sdf
+-- Symlinking: /home/galdrux/gazebo_projets/humanoid_ws/install/humanoid_bringup/share/ament_index/resource_index/package_run_dependencies/humanoid_bringup
+-- Symlinking: /home/galdrux/gazebo_projets/humanoid_ws/install/humanoid_bringup/share/ament_index/resource_index/parent_prefix_path/humanoid_bringup
+-- Symlinking: /home/galdrux/gazebo_projets/humanoid_ws/install/humanoid_bringup/share/humanoid_bringup/environment/ament_prefix_path.sh
+-- Symlinking: /home/galdrux/gazebo_projets/humanoid_ws/install/humanoid_bringup/share/humanoid_bringup/environment/ament_prefix_path.dsv
+-- Symlinking: /home/galdrux/gazebo_projets/humanoid_ws/install/humanoid_bringup/share/humanoid_bringup/environment/path.sh
+-- Symlinking: /home/galdrux/gazebo_projets/humanoid_ws/install/humanoid_bringup/share/humanoid_bringup/environment/path.dsv
+-- Symlinking: /home/galdrux/gazebo_projets/humanoid_ws/install/humanoid_bringup/share/humanoid_bringup/local_setup.bash
+-- Symlinking: /home/galdrux/gazebo_projets/humanoid_ws/install/humanoid_bringup/share/humanoid_bringup/local_setup.sh
+-- Symlinking: /home/galdrux/gazebo_projets/humanoid_ws/install/humanoid_bringup/share/humanoid_bringup/local_setup.zsh
+-- Symlinking: /home/galdrux/gazebo_projets/humanoid_ws/install/humanoid_bringup/share/humanoid_bringup/local_setup.dsv
+-- Symlinking: /home/galdrux/gazebo_projets/humanoid_ws/install/humanoid_bringup/share/humanoid_bringup/package.dsv
+-- Symlinking: /home/galdrux/gazebo_projets/humanoid_ws/install/humanoid_bringup/share/ament_index/resource_index/packages/humanoid_bringup
+-- Symlinking: /home/galdrux/gazebo_projets/humanoid_ws/install/humanoid_bringup/share/humanoid_bringup/cmake/humanoid_bringupConfig.cmake
+-- Symlinking: /home/galdrux/gazebo_projets/humanoid_ws/install/humanoid_bringup/share/humanoid_bringup/cmake/humanoid_bringupConfig-version.cmake
+-- Symlinking: /home/galdrux/gazebo_projets/humanoid_ws/install/humanoid_bringup/share/humanoid_bringup/package.xml

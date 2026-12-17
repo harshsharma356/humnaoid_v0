@@ -1,1 +1,1 @@
-prepend-non-duplicate-if-exists;PATH;bin
+/home/galdrux/gazebo_projets/humanoid_ws/build/humanoid_bringup/ament_cmake_environment_hooks/path.dsv

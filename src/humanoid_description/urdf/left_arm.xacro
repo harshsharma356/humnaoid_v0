@@ -40,7 +40,7 @@
             <origin xyz="-${left_arm_base_length / 2} 0 0" rpy="0 ${pi/2} 0"/>
         </collision>
 
-        <xacro:cylinder_inertia m="0.25" r="${left_arm_base_radius}" l="${left_arm_base_length}" o_xyz="-${left_arm_base_length / 2} 0 0" o_rpy="0 ${pi/2} 0" />
+        <xacro:cylinder_inertia m="0.39149888" r="${left_arm_base_radius}" l="${left_arm_base_length}" o_xyz="-${left_arm_base_length / 2} 0 0" o_rpy="0 ${pi/2} 0" />
 
     </link>
 
@@ -59,7 +59,7 @@
             <origin xyz="0 0 -${left_upper_arm_length / 2}" rpy="0 0 0"/>
         </collision>
 
-        <xacro:cylinder_inertia m="0.75" r="${left_upper_arm_radius}" l="${left_upper_arm_length}" o_xyz="0 0 -${left_upper_arm_length / 2}" o_rpy="0 0 0" />
+        <xacro:cylinder_inertia m="1.17449664" r="${left_upper_arm_radius}" l="${left_upper_arm_length}" o_xyz="0 0 -${left_upper_arm_length / 2}" o_rpy="0 0 0" />
 
     </link>
 
@@ -78,7 +78,7 @@
             <origin xyz="0 0 0" rpy="0 0 0"/>
         </collision>
 
-        <xacro:cylinder_inertia m="0.15" r="${left_upper_arm_forearm_base_radius}" l="${left_upper_arm_forearm_base_length}" o_xyz="0 0 0" o_rpy="0 0 0" />
+        <xacro:cylinder_inertia m="0.23489933" r="${left_upper_arm_forearm_base_radius}" l="${left_upper_arm_forearm_base_length}" o_xyz="0 0 0" o_rpy="0 0 0" />
 
     </link>
 
@@ -97,7 +97,7 @@
             <origin xyz="0 0 -${left_forearm_length / 2}" rpy="0 0 0"/>
         </collision>
 
-        <xacro:cylinder_inertia m="0.55" r="${left_forearm_radius}" l="${left_forearm_length}" o_xyz="0 0 -${left_forearm_length / 2}" o_rpy="0 0 0" />
+        <xacro:cylinder_inertia m="0.86129754" r="${left_forearm_radius}" l="${left_forearm_length}" o_xyz="0 0 -${left_forearm_length / 2}" o_rpy="0 0 0" />
 
     </link>
 
@@ -116,7 +116,7 @@
             <origin xyz="0 0 0" rpy="0 0 0"/>
         </collision>
 
-        <xacro:box_inertia m="0.18" x="${left_palm_length}" y="${left_palm_width}" z="${left_palm_height}" o_xyz="0 0 0" o_rpy="0 0 0" />
+        <xacro:box_inertia m="0.28187919" x="${left_palm_length}" y="${left_palm_width}" z="${left_palm_height}" o_xyz="0 0 0" o_rpy="0 0 0" />
 
     </link>
 
@@ -135,7 +135,7 @@
             <origin xyz="0 0 -${left_finger_length / 2}" rpy="0 0 0"/>
         </collision>
 
-        <xacro:cylinder_inertia m="0.02" r="${left_finger_radius}" l="${left_finger_length}" o_xyz="0 0 -${left_finger_length / 2}" o_rpy="0 0 0" />
+        <xacro:cylinder_inertia m="0.03131991" r="${left_finger_radius}" l="${left_finger_length}" o_xyz="0 0 -${left_finger_length / 2}" o_rpy="0 0 0" />
 
     </link>
 
@@ -154,7 +154,7 @@
             <origin xyz="0 0 -${left_finger_length / 2}" rpy="0 0 0"/>
         </collision>
 
-        <xacro:cylinder_inertia m="0.02" r="${left_finger_radius}" l="${left_finger_length}" o_xyz="0 0 -${left_finger_length / 2}" o_rpy="0 0 0" />
+        <xacro:cylinder_inertia m="0.03131991" r="${left_finger_radius}" l="${left_finger_length}" o_xyz="0 0 -${left_finger_length / 2}" o_rpy="0 0 0" />
 
     </link>
 
@@ -173,7 +173,7 @@
             <origin xyz="0 0 -${left_finger_length / 2}" rpy="0 0 0"/>
         </collision>
 
-        <xacro:cylinder_inertia m="0.02" r="${left_finger_radius}" l="${left_finger_length}" o_xyz="0 0 -${left_finger_length / 2}" o_rpy="0 0 0" />
+        <xacro:cylinder_inertia m="0.03131991" r="${left_finger_radius}" l="${left_finger_length}" o_xyz="0 0 -${left_finger_length / 2}" o_rpy="0 0 0" />
 
     </link>
 
@@ -192,7 +192,7 @@
             <origin xyz="0 0 -${left_finger_length / 2}" rpy="0 0 0"/>
         </collision>
 
-        <xacro:cylinder_inertia m="0.02" r="${left_finger_radius}" l="${left_finger_length}" o_xyz="0 0 -${left_finger_length / 2}" o_rpy="0 0 0" />
+        <xacro:cylinder_inertia m="0.03131991" r="${left_finger_radius}" l="${left_finger_length}" o_xyz="0 0 -${left_finger_length / 2}" o_rpy="0 0 0" />
 
     </link>
 
@@ -211,7 +211,7 @@
             <origin xyz="0 -${left_thumb_length / 2} 0" rpy="-${pi/2} 0 0"/>
         </collision>
 
-        <xacro:cylinder_inertia m="0.02" r="${left_thumb_radius}" l="${left_thumb_length}" o_xyz="0 -${left_thumb_length / 2} 0" o_rpy="-${pi/2} 0 0" />
+        <xacro:cylinder_inertia m="0.03131991" r="${left_thumb_radius}" l="${left_thumb_length}" o_xyz="0 -${left_thumb_length / 2} 0" o_rpy="-${pi/2} 0 0" />
 
     </link>
 

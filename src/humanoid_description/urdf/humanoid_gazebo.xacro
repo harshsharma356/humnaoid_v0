@@ -1,0 +1,61 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro">
+
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <gazebo>
+        <plugin filename="gz-sim-joint-state-publisher-system" name="gz::sim::systems::JointStatePublisher">
+
+            <joint_name>head_joint</joint_name>
+
+            <joint_name>right_hip_joint</joint_name>
+            <joint_name>right_knee_joint</joint_name>
+            <joint_name>right_ankle_joint</joint_name>
+            <joint_name>right_toe_joint</joint_name>
+
+            <joint_name>left_hip_joint</joint_name>
+            <joint_name>left_knee_joint</joint_name>
+            <joint_name>left_ankle_joint</joint_name>
+            <joint_name>left_toe_joint</joint_name>
+
+            <joint_name>right_arm_base_joint</joint_name>
+            <joint_name>right_upper_arm_joint</joint_name>
+            <joint_name>right_upper_arm_forearm_base_joint</joint_name>
+            <joint_name>right_forearm_joint</joint_name>
+            <joint_name>right_palm_joint</joint_name>
+            <joint_name>right_finger_joint_1</joint_name>
+            <joint_name>right_finger_joint_2</joint_name>
+            <joint_name>right_finger_joint_3</joint_name>
+            <joint_name>right_finger_joint_4</joint_name>
+            <joint_name>right_thumb_joint</joint_name>
+
+            <joint_name>left_arm_base_joint</joint_name>
+            <joint_name>left_upper_arm_joint</joint_name>
+            <joint_name>left_upper_arm_forearm_base_joint</joint_name>
+            <joint_name>left_forearm_joint</joint_name>
+            <joint_name>left_palm_joint</joint_name>
+            <joint_name>left_finger_joint_1</joint_name>
+            <joint_name>left_finger_joint_2</joint_name>
+            <joint_name>left_finger_joint_3</joint_name>
+            <joint_name>left_finger_joint_4</joint_name>
+            <joint_name>left_thumb_joint</joint_name>
+        </plugin>
+    </gazebo>
+
+</robot>
